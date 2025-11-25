@@ -1,0 +1,38 @@
+<resources>
+    <!-- Strings Gerais -->
+    <string name="app_name">Projetos FATEC Java</string>
+    <string name="calcular_btn">CALCULAR</string>
+    <string name="limpar_btn">LIMPAR</string>
+    <string name="resultado_label">RESULTADO</string>
+    <string name="campo_obrigatorio">Campo obrigatório.</string>
+    <string name="erro_entrada_invalida">Entrada inválida. Verifique os valores e tente novamente.</string>
+
+    <!-- App 2: Equação do 2º Grau -->
+    <string name="app2_title">Equação do 2º Grau</string>
+    <string name="app2_desc">Insira a, b e c da equação $ax^2 + bx + c = 0$:</string>
+    <string name="hint_a">Coeficiente A (Decimal)</string>
+    <string name="hint_b">Coeficiente B (Decimal)</string>
+    <string name="hint_c">Coeficiente C (Decimal)</string>
+    <string name="delta_label">Delta (Δ):</string>
+    <string name="x1_label">Raiz X1:</string>
+    <string name="x2_label">Raiz X2:</string>
+    <string name="msg_nao_e_segundo_grau">Não é uma equação do 2º Grau (A = 0).</string>
+    <string name="msg_nao_tem_raizes_reais">Não possui raízes reais (Δ < 0).</string>
+
+    <!-- App 3: Comparação e Soma de Ímpares -->
+    <string name="app3_title">Comparação e Soma</string>
+    <string name="app3_desc">Insira dois números inteiros para comparação e somatória:</string>
+    <string name="hint_num1">Número 1 (Inteiro)</string>
+    <string name="hint_num2">Número 2 (Inteiro)</string>
+    <string name="maior_btn">MAIOR NÚMERO</string>
+    <string name="somatoria_btn">SOMATÓRIA ÍMPARES</string>
+    <string name="maior_resultado_label">O maior número é:</string>
+    <string name="somatoria_resultado_label">Somatória dos ímpares no intervalo é:</string>
+
+    <!-- App 4: Números Primos no Intervalo -->
+    <string name="app4_title">Primos no Intervalo</string>
+    <string name="app4_desc">Insira o intervalo [Menor, Maior].</string>
+    <string name="primos_btn">ENCONTRAR PRIMOS</string>
+    <string name="primos_resultado_label">Números primos no intervalo:</string>
+    <string name="erro_intervalo">Erro: O menor deve ser >= 0 e o maior <= 50.</string>
+</resources>

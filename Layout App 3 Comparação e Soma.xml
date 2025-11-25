@@ -1,0 +1,102 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F0F4F8"
+    tools:context=".ComparaSomaActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app3_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1F2937"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app3_desc"
+        android:textSize="16sp"
+        android:textColor="#374151"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etNum1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_num1"
+        android:inputType="numberSigned"
+        android:minHeight="48dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etNum2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_num2"
+        android:inputType="numberSigned"
+        android:minHeight="48dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnMaior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/maior_btn"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#22C55E"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvMaior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#374151"
+        android:padding="8dp"
+        android:text="@string/maior_resultado_label"
+        android:background="@drawable/textview_bg"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnSomatoriaImpares"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/somatoria_btn"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#F59E0B"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvSomatoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#374151"
+        android:padding="8dp"
+        android:text="@string/somatoria_resultado_label"
+        android:background="@drawable/textview_bg"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvMensagemErroComparaSoma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#EF4444"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

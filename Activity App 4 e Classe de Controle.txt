@@ -1,0 +1,123 @@
+package com.fatec.myprojects; // Ajuste o nome do pacote conforme seu projeto
+
+import androidx.appcompat.app.AppCompatActivity;
+import android.os.Bundle;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.List;
+
+public class PrimosIntervaloActivity extends AppCompatActivity {
+
+    private EditText etMenor, etMaior;
+    private TextView tvPrimosResultado, tvMensagemErro;
+
+    /**
+     * Classe de Controle para a lógica de Números Primos.
+     */
+    public static class PrimosController {
+
+        /**
+         * Verifica se um número é primo.
+         */
+        private boolean isPrimo(int n) {
+            if (n <= 1) return false;
+            if (n <= 3) return true;
+            if (n % 2 == 0 || n % 3 == 0) return false;
+            for (int i = 5; i * i <= n; i = i + 6) {
+                if (n % i == 0 || n % (i + 2) == 0) return false;
+            }
+            return true;
+        }
+
+        /**
+         * Retorna uma String com todos os números primos no intervalo [menor, maior].
+         */
+        public String encontrarPrimos(int menor, int maior) {
+            // A validação já deve garantir que menor <= maior e as restrições de limite
+            
+            List<Integer> primos = new ArrayList<>();
+            for (int i = menor; i <= maior; i++) {
+                if (isPrimo(i)) {
+                    primos.add(i);
+                }
+            }
+
+            // Converte a lista de inteiros para uma string separada por vírgula
+            StringBuilder sb = new StringBuilder();
+            for (int i = 0; i < primos.size(); i++) {
+                sb.append(primos.get(i));
+                if (i < primos.size() - 1) {
+                    sb.append(", ");
+                }
+            }
+            return sb.toString();
+        }
+    }
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_primos);
+
+        // Inicialização dos componentes
+        etMenor = findViewById(R.id.etMenor);
+        etMaior = findViewById(R.id.etMaior);
+        tvPrimosResultado = findViewById(R.id.tvPrimosResultado);
+        tvMensagemErro = findViewById(R.id.tvMensagemErroPrimos);
+        Button btnEncontrarPrimos = findViewById(R.id.btnEncontrarPrimos);
+
+        btnEncontrarPrimos.setOnClickListener(v -> encontrarPrimosNoIntervalo());
+    }
+
+    private void limparCampos() {
+        etMenor.setText("");
+        etMaior.setText("");
+        tvPrimosResultado.setText("");
+    }
+
+    private void encontrarPrimosNoIntervalo() {
+        tvMensagemErro.setText("");
+        tvPrimosResultado.setText("");
+
+        try {
+            // 1. Obter e validar entradas
+            String strMenor = etMenor.getText().toString().trim();
+            String strMaior = etMaior.getText().toString().trim();
+
+            if (strMenor.isEmpty() || strMaior.isEmpty()) {
+                tvMensagemErro.setText(R.string.campo_obrigatorio);
+                return;
+            }
+
+            int menor = Integer.parseInt(strMenor);
+            int maior = Integer.parseInt(strMaior);
+            
+            // Requisito: O menor deles deve ser >= 0 e o maior <= 50.
+            if (menor < 0 || maior > 50 || menor > maior) {
+                tvMensagemErro.setText(R.string.erro_intervalo);
+                limparCampos();
+                return;
+            }
+            
+            // 2. Instanciar e chamar a classe de controle
+            PrimosController controller = new PrimosController();
+            String resultadoPrimos = controller.encontrarPrimos(menor, maior);
+
+            // 3. Exibir resultado
+            if (resultadoPrimos.isEmpty()) {
+                 tvPrimosResultado.setText("Nenhum número primo encontrado no intervalo.");
+            } else {
+                 tvPrimosResultado.setText(resultadoPrimos);
+            }
+
+        } catch (NumberFormatException e) {
+            tvMensagemErro.setText(R.string.erro_entrada_invalida);
+            limparCampos();
+        } catch (Exception e) {
+            tvMensagemErro.setText(getString(R.string.erro_entrada_invalida) + " " + e.getMessage());
+            limparCampos();
+        }
+    }
+}

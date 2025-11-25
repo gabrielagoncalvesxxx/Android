@@ -1,0 +1,125 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F0F4F8"
+    tools:context=".RaizesQuadraticActivity">
+
+    <TextView
+        android:id="@+id/title_app2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app2_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1F2937"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app2_desc"
+        android:textSize="16sp"
+        android:textColor="#374151"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_a"
+        android:inputType="numberDecimal|numberSigned"
+        android:minHeight="48dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etB"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_b"
+        android:inputType="numberDecimal|numberSigned"
+        android:minHeight="48dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etC"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_c"
+        android:inputType="numberDecimal|numberSigned"
+        android:minHeight="48dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnCalcularQuadratic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/calcular_btn"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#4F46E5"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+    
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/resultado_label"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1F2937"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvDelta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#374151"
+        android:padding="4dp"
+        android:text="@string/delta_label"
+        android:background="@drawable/textview_bg"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvX1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#374151"
+        android:padding="4dp"
+        android:text="@string/x1_label"
+        android:background="@drawable/textview_bg"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvX2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#374151"
+        android:padding="4dp"
+        android:text="@string/x2_label"
+        android:background="@drawable/textview_bg"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvMensagemErro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#EF4444"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

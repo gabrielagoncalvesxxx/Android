@@ -1,0 +1,38 @@
+<resources>
+    <!-- General Strings -->
+    <string name="app_name">FATEC Java Projects</string>
+    <string name="calcular_btn">CALCULATE</string>
+    <string name="limpar_btn">CLEAR</string>
+    <string name="resultado_label">RESULT</string>
+    <string name="campo_obrigatorio">Required field.</string>
+    <string name="erro_entrada_invalida">Invalid input. Check the values and try again.</string>
+
+    <!-- App 2: Quadratic Equation -->
+    <string name="app2_title">Quadratic Equation</string>
+    <string name="app2_desc">Enter a, b, and c for the equation $ax^2 + bx + c = 0$:</string>
+    <string name="hint_a">Coefficient A (Decimal)</string>
+    <string name="hint_b">Coefficient B (Decimal)</string>
+    <string name="hint_c">Coefficient C (Decimal)</string>
+    <string name="delta_label">Delta (Δ):</string>
+    <string name="x1_label">Root X1:</string>
+    <string name="x2_label">Root X2:</string>
+    <string name="msg_nao_e_segundo_grau">Not a quadratic equation (A = 0).</string>
+    <string name="msg_nao_tem_raizes_reais">Has no real roots (Δ < 0).</string>
+
+    <!-- App 3: Comparison and Odd Sum -->
+    <string name="app3_title">Comparison and Sum</string>
+    <string name="app3_desc">Enter two integers for comparison and summation:</string>
+    <string name="hint_num1">Number 1 (Integer)</string>
+    <string name="hint_num2">Number 2 (Integer)</string>
+    <string name="maior_btn">GREATER NUMBER</string>
+    <string name="somatoria_btn">ODD SUMMATION</string>
+    <string name="maior_resultado_label">The greater number is:</string>
+    <string name="somatoria_resultado_label">Sum of odd numbers in the interval is:</string>
+
+    <!-- App 4: Prime Numbers in Range -->
+    <string name="app4_title">Primes in Range</string>
+    <string name="app4_desc">Enter the range [Smaller, Larger].</string>
+    <string name="primos_btn">FIND PRIMES</string>
+    <string name="primos_resultado_label">Prime numbers in the range:</string>
+    <string name="erro_intervalo">Error: The smaller number must be >= 0 and the larger <= 50.</string>
+</resources>
